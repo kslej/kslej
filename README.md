@@ -17,12 +17,23 @@ Computer Vision 모델을 학습시키고, 모델을 실제로 사용하기까�
 
 [개인 프로젝트 더 보기 →](https://bolero2.github.io/projects/) · 일부 저장소는 열람 권한이 필요합니다.
 
+## Open Source
+
+[RustFS](https://github.com/rustfs/rustfs)에 기여한 두 PR이 병합됐습니다. [개발 기록](https://bolero2.github.io/posts/rustfs-ftps-amqp/)
+
+- [#8064](https://github.com/rustfs/rustfs/pull/8064) · FTPS 파일 업로드를 Multipart Streaming으로 변경
+- [#8066](https://github.com/rustfs/rustfs/pull/8066) · AMQP 알림의 Records에 S3 Event를 직접 전달하도록 수정
+
 ## Writing
 
-- [Claude Code로 작업하던 것을 Codex에서 이어서 하려면?](https://bolero2.github.io/posts/handoff/)
-- [git -C로 commit 하면, 어느 Repository를 검사할까?](https://bolero2.github.io/posts/git-directory/)
-- [Timeout이 나서 다시 요청했는데, 왜 2번 저장될까?](https://bolero2.github.io/posts/retry/)
-- [k8s/kubeflow pipeline gpu in on-premise](https://bolero2.github.io/posts/kubeflow-gpu/)
+- [Model Atlas 개발 기록 — 오분류 이미지와 임베딩 시각화](https://bolero2.github.io/posts/model-atlas-errors/)
+- [pg_lake 이관 전후 데이터 비교와 목록 조회 쿼리 검증](https://bolero2.github.io/posts/pg-lake-validation/)
+- [MinIO에서 RustFS로 전환할 때 S3 API 동작 확인하기](https://bolero2.github.io/posts/rustfs-s3/)
+- [Claude Code와 Playwright를 이용한 QA 재현 및 검증](https://bolero2.github.io/posts/playwright-qa/)
+- [HANDOFF.md를 활용한 Claude Code와 Codex 간 작업 인계](https://bolero2.github.io/posts/handoff/)
+- [에이전트 훅에서 git -C 옵션에 따른 커밋 대상 저장소 판별](https://bolero2.github.io/posts/git-directory/)
+- [API 타임아웃 후 재시도 시 멱등성 키로 중복 저장 방지](https://bolero2.github.io/posts/retry/)
+- [온프레미스 GPU 서버에 Kubernetes와 Kubeflow Pipelines 설치하기](https://bolero2.github.io/posts/kubeflow-gpu/)
 - [Scikit Learn 모델에서 std. error, t-value, p-value 구하기](https://bolero2.github.io/posts/regression-statistics/)
 
 [전체 글 →](https://bolero2.github.io/) · [RSS](https://bolero2.github.io/feed.xml)
